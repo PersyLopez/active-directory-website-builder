@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+
+# Data
+var/stripe-events/*
+!var/stripe-events/.gitkeep
+var/stripe-events-failed/*
+!var/stripe-events-failed/.gitkeep
+
